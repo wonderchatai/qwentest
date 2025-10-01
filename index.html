@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBot AI - Intelligent Conversations</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-robot"></i>
+                <span>ChatBot AI</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="nav-cta">
+                <button class="btn btn-outline">Sign In</button>
+                <button class="btn btn-primary">Get Started</button>
+                <!-- Dark Mode Toggle moved inside the mobile menu -->
+                <button class="dark-mode-toggle" id="darkModeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Experience the Future of <span class="highlight">AI Conversations</span></h1>
+                <p>ChatBot AI understands context, remembers conversations, and provides intelligent responses that feel natural and human-like.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-large">Start Free Trial</button>
+                    <button class="btn btn-outline btn-large"><i class="fas fa-play-circle"></i> Watch Demo</button>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>99.9%</h3>
+                        <p>Accuracy</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Availability</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10M+</h3>
+                        <p>Conversations</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <div class="chat-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="chat-name">ChatBot AI</div>
+                        <div class="chat-status">Online</div>
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message bot-message">
+                            Hello! I'm your AI assistant. How can I help you today?
+                        </div>
+                        <div class="message user-message">
+                            Can you explain how AI works?
+                        </div>
+                        <div class="message bot-message">
+                            Sure! AI works by training models on large datasets to recognize patterns and make predictions.
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" placeholder="Type your message...">
+                        <button><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Demo Section -->
+    <section class="live-demo">
+        <div class="container">
+            <div class="section-header">
+                <h2>Try Our Live Demo</h2>
+                <p>Experience the power of our AI chatbot firsthand</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-chat">
+                    <div class="demo-chat-header">
+                        <div class="demo-chat-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="demo-chat-name">ChatBot AI</div>
+                        <div class="demo-chat-status">Online</div>
+                    </div>
+                    <div class="demo-chat-messages" id="demoChatMessages">
+                        <div class="message bot-message">
+                            Welcome to our live demo! Ask me anything about our AI technology.
+                        </div>
+                    </div>
+                    <div class="demo-chat-input">
+                        <input type="text" id="demoChatInput" placeholder="Ask me something...">
+                        <button id="demoSendButton"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+                <div class="demo-features">
+                    <div class="demo-feature">
+                        <i class="fas fa-brain"></i>
+                        <h3>Contextual Understanding</h3>
+                        <p>Our AI remembers conversation history and understands context.</p>
+                    </div>
+                    <div class="demo-feature">
+                        <i class="fas fa-language"></i>
+                        <h3>Multi-Language Support</h3>
+                        <p>Communicate in over 50 languages with accurate translation.</p>
+                    </div>
+                    <div class="demo-feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure & Private</h3>
+                        <p>All conversations are encrypted and never shared with third parties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features</h2>
+                <p>Discover what makes our AI chatbot stand out from the rest</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Advanced AI</h3>
+                    <p>Powered by state-of-the-art neural networks that understand context and nuance in conversations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Natural Conversations</h3>
+                    <p>Engage in fluid, human-like conversations that feel natural and intuitive.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Private</h3>
+                    <p>Your conversations are encrypted and never shared with third parties.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Multi-Language</h3>
+                    <p>Communicate in over 50 languages with accurate translation and understanding.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Responses</h3>
+                    <p>Get answers in milliseconds, available 24/7 for immediate assistance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Easy Integration</h3>
+                    <p>Seamlessly integrate with your existing workflows and applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Getting started with our AI chatbot is simple and straightforward</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Sign Up</h3>
+                    <p>Create your account and set up your preferences</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Customize</h3>
+                    <p>Tailor the chatbot to match your needs and brand</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Integrate</h3>
+                    <p>Connect to your website, app, or communication channels</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Start Conversing</h3>
+                    <p>Begin having intelligent conversations with users</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Users Say</h2>
+                <p>Join thousands of satisfied users who trust our AI technology</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonials-swiper">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                            <div class="user-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Product Manager</p>
+                            </div>
+                        </div>
+                        <p>"This AI chatbot has revolutionized how we interact with customers. The responses are incredibly accurate and natural."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                            <div class="user-info">
+                                <h4>Michael Chen</h4>
+                                <p>Startup Founder</p>
+                            </div>
+                        </div>
+                        <p>"The integration was seamless and the results exceeded our expectations. Customer satisfaction has increased by 40%."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+                            <div class="user-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Customer Support Lead</p>
+                            </div>
+                        </div>
+                        <p>"Our team can now focus on complex issues while the AI handles routine inquiries. It's been a game-changer for productivity."</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that works best for your needs</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price"><span class="dollar">$</span>29<span class="period">/month</span></div>
+                    <p>Perfect for small businesses and startups</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Up to 10,000 messages/month</li>
+                        <li><i class="fas fa-check"></i> Basic AI capabilities</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-check"></i> 1 chatbot</li>
+                        <li><i class="fas fa-check"></i> Standard integrations</li>
+                    </ul>
+                    <button class="btn btn-outline">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular">Most Popular</div>
+                    <h3>Professional</h3>
+                    <div class="price"><span class="dollar">$</span>79<span class="period">/month</span></div>
+                    <p>Ideal for growing businesses</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Up to 100,000 messages/month</li>
+                        <li><i class="fas fa-check"></i> Advanced AI capabilities</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> 5 chatbots</li>
+                        <li><i class="fas fa-check"></i> Advanced integrations</li>
+                        <li><i class="fas fa-check"></i> Analytics dashboard</li>
+                    </ul>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price"><span class="dollar">$</span>199<span class="period">/month</span></div>
+                    <p>For large organizations with custom needs</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited messages</li>
+                        <li><i class="fas fa-check"></i> Custom AI training</li>
+                        <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check"></i> Unlimited chatbots</li>
+                        <li><i class="fas fa-check"></i> All integrations</li>
+                        <li><i class="fas fa-check"></i> Custom analytics</li>
+                        <li><i class="fas fa-check"></i> API access</li>
+                    </ul>
+                    <button class="btn btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our AI chatbot</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How does the AI chatbot understand context?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our AI uses advanced natural language processing models that analyze the entire conversation history to understand context and provide relevant responses.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Can I customize the chatbot's personality?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, our platform allows you to customize the chatbot's tone, personality, and response style to match your brand voice and requirements.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take to set up?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most customers get up and running in under 10 minutes. Our intuitive setup process guides you through configuration, training, and deployment.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Is my data secure?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We use industry-standard encryption and comply with GDPR and other privacy regulations to ensure your data remains secure.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What languages do you support?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We support over 50 languages including English, Spanish, French, German, Chinese, Japanese, and many more.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Transform Your Conversations?</h2>
+            <p>Join thousands of businesses already using our AI technology</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large">Start Free Trial</button>
+                <button class="btn btn-outline btn-large">Schedule a Demo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>ChatBot AI</span>
+                    </div>
+                    <p>Intelligent conversations powered by advanced AI technology.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">Solutions</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">API Status</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ChatBot AI. All rights reserved.</p>
+                <p>Built with <a href="https://wonderchat.dev" target="_blank">WonderChat AI</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
